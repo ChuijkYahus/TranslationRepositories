@@ -626,6 +626,9 @@ item.trickster:
   inactive_spawner_spell_core: 磨难法术核心外壳
   spawner_spell_core: 磨难法术核心
 
+  music_disc_quintessence: 音乐唱片
+  music_disc_quintessence.desc: Shou Haruka - Quintessence
+
 block.trickster:
   spell_resonator: 法术谐振器
   spell_construct: 法术组构台
@@ -661,6 +664,9 @@ entity.trickster:
 effect.trickster:
   mana_boost: 魔力超流
   mana_deficiency: 魔力降流
+
+jukebox_song.trickster:
+  quintessence: Shou Haruka - Quintessence
 
 tag.item.trickster:
   holdable_hat: 可手持的帽子
