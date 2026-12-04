@@ -1,0 +1,34 @@
+entity.lunatrick:
+  block_prop: 方块道具
+  item_prop: 物品道具
+
+block.lunatrick:
+  infused_tiles: 灌注陶瓦
+  infused_tile_stairs: 灌注陶瓦楼梯
+  infused_tile_slab: 灌注陶瓦台阶
+  congealed_ichor: 灵液凝胶
+  ichor_channel: 灵液通道
+
+trickster:
+  trick.lunatrick:
+    create_item_prop: 杂耍师道具之技巧
+    create_block_prop: 建筑师道具之技巧
+    set_prop_position: 舞台人员之技巧
+    set_prop_basis: 绕转之技巧
+
+    to_text: 词汇之曲变
+    join_text: 语言学家之曲变
+    break_text: 词源学家之曲变
+    substring: 剪贴簿之曲变
+    find_substring: 词典之曲变
+    format_text: 书法家之曲变
+
+    read_text: 书吏之辑流
+    write_text: 书吏之技巧
+    read_name: 绰号之辑流
+    write_name: 绰号之技巧
+
+    shift_caster: 筛选工之技巧
+
+  fragment.lunatrick:
+    text: 字符弦

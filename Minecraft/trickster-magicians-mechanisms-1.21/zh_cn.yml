@@ -1,0 +1,40 @@
+trickster:
+  trick.mage_mech:
+    get_mass: 惯性之辑流
+    get_com: 平衡之辑流
+    get_velocity: 偏差量之辑流
+    get_air_pressure: 气压计之辑流
+
+    assemble: 拆裂之技巧
+    impulse: 推进器之技巧
+    push: 牛顿之技巧
+
+    get_joints: 织锦之辑流
+    get_linked: 编织之辑流
+
+    bearing_joint: 线轴之技巧
+    destroy_joint: 拆散之技巧
+    link_joint: 编织者之技巧
+    unlink_joint: 梳理之技巧
+
+    set_motor: 玩偶师之技巧
+    set_friction: 势之技巧
+
+    clamp: 老虎钳之曲变
+  fragment:
+    mage_mech:
+      joint: 绑定结
+    class:
+      JointFragment: 绑定结
+
+mage_mech:
+  joint: "绑定结"
+  joint_type.mage_mech:
+    revolute: "旋转"
+
+  blunder:
+    joint_already_linked: 绑定结已经编织
+    joint_invalid: 绑定结不存在
+    joint_not_linked: 绑定结尚未编织
+    joints_not_close_enough: 绑定结距离过远或未对齐
+    not_sub_level: 位置不在脱格结构内
