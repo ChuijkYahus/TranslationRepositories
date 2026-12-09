@@ -453,7 +453,7 @@
   "message.rubinated_nether.hyperrubination_missing_rune": "祭坛周围没有已激活的相应符文",
   "message.rubinated_nether.reconstitution_no_blocks": "没有可供抽取的耀红方块",
   "item.rubinated_nether.constructed": "%s（人造）",
-  "tooltip.rubinated_nether.generated": "生成而来",
+  "tooltip.rubinated_nether.generated": "生成",
 
   "item.rubinated_nether.bronze_chainsaw": "青铜链锯",
 
